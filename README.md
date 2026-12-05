@@ -1,6 +1,6 @@
 # Hi, I'm Quoc An 🐭
 
-**Full-Stack Developer** based in Vietnam with one year of experience building **full-stack** web applications.
+**Full-Stack Developer**
 
 I've been working on enterprise systems like Human Resource platforms, geospatial mapping apps, and AI-powered document processing pipelines — using .NET on the backend and React/TypeScript on the frontend.
 
